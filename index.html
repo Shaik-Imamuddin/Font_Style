@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Style Converter</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="head">
+            <h1>Text Style Converter</h1>
+        </div>
+
+        <form onsubmit="changeFont(event)">
+            <label class="primtxt" for="textinput">Enter Your Text</label>
+
+            <textarea id="textinput" rows="10" cols="60" placeholder="Type your text here..."></textarea>
+
+            <label for="fonts" class="primtxt">Choose Font Family</label>
+
+            <select name="fonts" id="fonts">
+                <option value="'Poppins', sans-serif">Poppins</option>
+                <option value="'Roboto', sans-serif">Roboto</option>
+                <option value="'Lato', sans-serif">Lato</option>
+                <option value="'Montserrat', sans-serif">Montserrat</option>
+                <option value="'Raleway', sans-serif">Raleway</option>
+                <option value="'Playfair Display', serif">Playfair Display</option>
+                <option value="'Merriweather', serif">Merriweather</option>
+                <option value="'Dancing Script', cursive">Dancing Script</option>
+                <option value="'Pacifico', cursive">Pacifico</option>
+                <option value="'DynaPuff', cursive">DynaPuff</option>
+                <option value="'Orbitron', sans-serif">Orbitron</option>
+                <option value="'Rubik Iso', cursive">Rubik Iso</option>
+                <option value="'Titillium Web', sans-serif">Titillium Web</option>
+                <option value="'Aboreto', cursive">Aboreto</option>
+            </select>
+
+            <br />
+
+            <input type="submit" value="Convert" />
+        </form>
+
+        <label class="primtxt" for="newtext">Converted Text</label>
+
+        <textarea id="newtext" rows="10" cols="60" readonly></textarea>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
